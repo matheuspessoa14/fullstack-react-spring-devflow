@@ -16,18 +16,21 @@ Projeto full stack de gerenciamento de tarefas desenvolvido com React, Spring Bo
 - Vite
 - Axios
 
----
-
 ## 🚀 Objetivo
 
-Projeto desenvolvido para prática de:
-- APIs REST
-- arquitetura full stack
-- integração React + Spring Boot
-- banco de dados relacional
-- autenticação e CRUD
+Projeto desenvolvido para prática e aprimoramento de:
 
----
+- APIs REST
+- Arquitetura full stack
+- Integração entre React e Spring Boot
+- Banco de dados relacionais
+- Autenticação e autorização
+- Operações CRUD
+- Boas práticas no desenvolvimento web
+
+## 📌 Status
+
+🚧 Em desenvolvimento
 
 ## 👨‍💻 Autor
 
